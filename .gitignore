@@ -14,7 +14,7 @@ override.tf.json
 terraform.rc
 
 # SSH Keys (never commit private keys)
-terra-key
+terra-key-ec2
 *.pem
 
 # OS
